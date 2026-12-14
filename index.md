@@ -20,7 +20,7 @@ Resten av året – hela vägen fram till nyårsafton – består av ett kolsvar
 
 ---
 
-Tal som $10^{100}$ år är egentligen för stora för att känna i magen, men det finns en bild som gör skalan möjlig att greppa.
+Tal som 10<sup>100</sup> år är egentligen för stora för att känna i magen, men det finns en bild som gör skalan möjlig att greppa.
 
 Börja med något litet: **ett enda sandkorn**. Det rymmer fler atomer än det finns sandkorn på alla jordens stränder tillsammans. Skala nu upp det till hela jorden, solen, Vintergatans hundratals miljarder stjärnor och alla biljoner galaxer vi kan se. Totalt innehåller det observerbara universum ungefär **10<sup>80</sup> atomer**.
 
