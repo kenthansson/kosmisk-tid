@@ -8,7 +8,7 @@ Allt detta – från Big Bang, genom galaxernas födelse, dinosauriernas era och
 
 ---
 
-Så tillbaka till frågan: om hela universums livslängd, fram till att all energi har jämnat ut sig i **värmedöden** om ungefär 10^100$ år, utgör ett enda kalenderår – var på det året befinner vi oss i dag?
+Så tillbaka till frågan: om hela universums livslängd, fram till att all energi har jämnat ut sig i **värmedöden** om ungefär 10<sup>100</sup> år, utgör ett enda kalenderår – var på det året befinner vi oss i dag?
 
 Med nästan fjorton miljarder år i ryggen känns det rimligt att gissa på någonstans under våren, eller åtminstone en bit in i januari. Men vi är inte i närheten av slutet på januari. Vi har inte ens kommit till lunch på nyårsdagen, inte igenom den första timmen och inte ens förbi den första minuten.
 
@@ -22,11 +22,11 @@ Resten av året – hela vägen fram till nyårsafton – består av ett kolsvar
 
 Tal som $10^{100}$ år är egentligen för stora för att känna i magen, men det finns en bild som gör skalan möjlig att greppa.
 
-Börja med något litet: **ett enda sandkorn**. Det rymmer fler atomer än det finns sandkorn på alla jordens stränder tillsammans. Skala nu upp det till hela jorden, solen, Vintergatans hundratals miljarder stjärnor och alla biljoner galaxer vi kan se. Totalt innehåller det observerbara universum ungefär **$10^{80}$ atomer**.
+Börja med något litet: **ett enda sandkorn**. Det rymmer fler atomer än det finns sandkorn på alla jordens stränder tillsammans. Skala nu upp det till hela jorden, solen, Vintergatans hundratals miljarder stjärnor och alla biljoner galaxer vi kan se. Totalt innehåller det observerbara universum ungefär **10<sup>80</sup> atomer**.
 
 Låt hela den svindlande mängden atomer motsvara universums totala livslängd. Hur många atomer har vi förbrukat under de 13,8 miljarder år som gått sedan Big Bang?
 
-Inte ens en. En enda atom ur hela universum motsvarar i den här skalan omkring $10^{20}$ år – över **sju miljarder gånger längre** än universum hittills har existerat.
+Inte ens en. En enda atom ur hela universum motsvarar i den här skalan omkring 10<sup>20</sup> år – över **sju miljarder gånger längre** än universum hittills har existerat.
 
 För att få fram vår egen tid måste du plocka ut **en enda atom** ur hela det observerbara universum. Sedan delar du den ensamma atomen i lika stora bitar mellan **alla drygt 8,3 miljarder människor på jorden** – och plockar upp **en enda persons** pyttelilla skärva.
 
