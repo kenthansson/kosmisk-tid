@@ -8,7 +8,7 @@ Allt detta – från Big Bang, genom galaxernas födelse, dinosauriernas era och
 
 ---
 
-Så tillbaka till frågan: om hela universums livslängd, fram till att all energi har jämnat ut sig i **värmedöden** om ungefär $10^{100}$ år, utgör ett enda kalenderår – var på det året befinner vi oss i dag?
+Så tillbaka till frågan: om hela universums livslängd, fram till att all energi har jämnat ut sig i **värmedöden** om ungefär 10^100$ år, utgör ett enda kalenderår – var på det året befinner vi oss i dag?
 
 Med nästan fjorton miljarder år i ryggen känns det rimligt att gissa på någonstans under våren, eller åtminstone en bit in i januari. Men vi är inte i närheten av slutet på januari. Vi har inte ens kommit till lunch på nyårsdagen, inte igenom den första timmen och inte ens förbi den första minuten.
 
